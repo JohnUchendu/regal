@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Tenor+Sans&family=Raleway:wght@200;300;400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --oxblood: #6B0F1A;
+  --oxblood-dark: #4A0B12;
+  --oxblood-light: #8B1525;
+  --oxblood-muted: #9B3A47;
+  --oxblood-pale: #F5E8EA;
+  --cream: #F7F4EF;
+  --off-white: #FAFAF8;
+  --warm-gray: #E8E4DE;
+  --mid-gray: #C4BDB4;
+  --text-gray: #8A8178;
+  --dark: #1A1410;
+  --nav-h: 80px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Tenor Sans', sans-serif;
+  background: #fff;
+  color: var(--dark);
+  overflow-x: hidden;
+  cursor: none;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--oxblood); }
+
+/* Custom cursor */
+.cursor {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  background: var(--oxblood);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s, height 0.3s, background 0.3s;
+}
+
+.cursor-ring {
+  position: fixed;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--oxblood);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s, height 0.3s, opacity 0.3s;
+  opacity: 0.5;
+}
+
+.cursor-hover .cursor {
+  width: 16px;
+  height: 16px;
+}
+
+.cursor-hover .cursor-ring {
+  width: 48px;
+  height: 48px;
+}
+
+/* Ticker animation */
+@keyframes ticker {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.ticker-track {
+  animation: ticker 28s linear infinite;
+}
+
+/* Scroll pulse */
+@keyframes scrollpulse {
+  0%, 100% { opacity: 0.3; transform: scaleY(1); }
+  50%       { opacity: 1;   transform: scaleY(0.6); transform-origin: top; }
+}
+
+.scroll-pulse {
+  animation: scrollpulse 2s ease-in-out infinite;
+}
+
+/* Hero fade-in */
+@keyframes heroFade {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.hero-animate {
+  animation: heroFade 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.2s both;
+}
+
+/* Underline hover */
+.nav-underline {
+  position: relative;
+}
+
+.nav-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--oxblood);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.nav-underline:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Collection hover scale */
+.collection-img-wrap {
+  transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.collection-card:hover .collection-img-wrap {
+  transform: scale(1.05);
+}
+
+/* Collection overlay on hover */
+.collection-overlay {
+  background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 50%);
+  transition: background 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.collection-card:hover .collection-overlay {
+  background: linear-gradient(to top, rgba(107,15,26,0.65) 0%, transparent 50%);
+}
+
+/* Arrow reveal */
+.collection-arrow {
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.4s, transform 0.4s;
+}
+
+.collection-card:hover .collection-arrow {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Lookbook hover */
+.look-info {
+  transform: translateY(12px);
+  opacity: 0;
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), opacity 0.4s;
+}
+
+.look-card:hover .look-info {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.look-hover-bg {
+  transition: background 0.4s;
+}
+
+.look-card:hover .look-hover-bg {
+  background: rgba(107,15,26,0.35);
+}
+
+/* Press hover */
+.press-pub-name {
+  transition: color 0.4s;
+}
+
+.press-grid-item:hover .press-pub-name {
+  color: var(--oxblood);
+}
+
+/* CTA line */
+.cta-line {
+  width: 48px;
+  height: 1px;
+  background: var(--oxblood);
+  transition: width 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.hero-cta:hover .cta-line {
+  width: 80px;
+}
+
+/* Mobile nav toggle */
+.mobile-nav {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  body { cursor: auto; }
+  .cursor, .cursor-ring { display: none; }
+  .mobile-nav { display: block; }
+}
