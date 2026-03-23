@@ -5,9 +5,9 @@ import SectionLabel from "@/components/SectionLabel";
 import CollectionCard from "@/components/CollectionCard";
 
 export const metadata: Metadata = {
-  title: "REGAL — House of Fashion | Lagos",
+  title: "REGAL — House of Fashion | ",
   description:
-    "REGAL is a Lagos-born fashion house crafting ready-to-wear, bespoke tailoring, and accessories for extraordinary women. New season now.",
+    "REGAL is a London-born fashion house crafting ready-to-wear, bespoke tailoring, and accessories for extraordinary women. New season now.",
   alternates: { canonical: "/" },
 };
 
@@ -46,7 +46,7 @@ const lookItems = [
 ];
 
 const pressItems = [
-  { pub: "Vogue Africa", quote: "\"A Lagos brand with global ambitions and the craft to match.\"" },
+  { pub: "Vogue Africa", quote: "\"A Port Harcourt brand with global ambitions and the craft to match.\"" },
   { pub: "Thisday Style", quote: "\"Rewriting what power dressing means for African women.\"" },
   { pub: "Guardian Life", quote: "\"Impeccable construction. Unapologetic silhouette.\"" },
   { pub: "ARISE", quote: "\"The brand every Lagos woman is watching.\"" },
@@ -72,7 +72,7 @@ export default function HomePage() {
           />
           <div className="relative z-10 hero-animate">
             <p className="font-light text-[10px] tracking-[0.35em] uppercase text-oxblood-muted mb-6">
-              House of Fashion · Lagos, Nigeria
+              House of Fashion · Port Harcourt, Nigeria
             </p>
             <h1
               className="font-serif font-light text-white leading-[0.9] mb-10"
@@ -82,7 +82,7 @@ export default function HomePage() {
               <em className="italic text-oxblood-muted">Power.</em>
             </h1>
             <p className="font-light text-[13px] tracking-wide text-mid-gray leading-[1.8] max-w-xs mb-14">
-              Regal is a contemporary fashion house rooted in Lagos, dressing
+              Regal is a contemporary fashion house rooted in London, dressing
               the woman who commands every room she enters.
             </p>
             <Link
@@ -140,7 +140,7 @@ export default function HomePage() {
           </blockquote>
           <div className="w-px h-20 mx-auto mb-10" style={{ background: "var(--warm-gray)" }} />
           <p className="font-light text-[13px] tracking-wide text-text-gray leading-[2]">
-            Born in Lagos. Carried globally. Every piece a declaration.
+            Born in London. Carried globally. Every piece a declaration.
           </p>
         </div>
       </section>

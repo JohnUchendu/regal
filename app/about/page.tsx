@@ -5,7 +5,7 @@ import SectionLabel from "@/components/SectionLabel";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "The story behind REGAL — a Lagos-born fashion house built on craft, identity, and distinction. Dressing extraordinary African women for the world.",
+    "The story behind REGAL — a London-born fashion house built on craft, identity, and distinction. Dressing extraordinary African women for the world.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About | REGAL",
@@ -31,7 +31,7 @@ const values = [
 ];
 
 const milestones = [
-  { year: "2020", event: "Regal founded in Victoria Island, Lagos" },
+  { year: "2020", event: "Regal founded in Port Harcourt" },
   { year: "2021", event: "Debut collection — The Origin — sells out in 72 hours" },
   { year: "2022", event: "First bespoke atelier service launched" },
   { year: "2023", event: "Featured in Vogue Africa's fashion power list" },

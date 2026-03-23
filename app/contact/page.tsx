@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact | REGAL",
     description:
-      "Book a bespoke consultation or reach the REGAL team. Studio in Victoria Island, Lagos. hello@regalofficial.com",
+      "Book a bespoke consultation or reach the REGAL team. Studio in D-line, Port Harcourt. hello@regalofficial.com",
     url: "/contact",
   },
 };

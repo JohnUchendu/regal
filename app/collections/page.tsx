@@ -5,7 +5,7 @@ import CollectionCard from "@/components/CollectionCard";
 export const metadata: Metadata = {
   title: "Collections",
   description:
-    "Browse all REGAL collections — six seasons of statement dressing from Lagos. Ready-to-wear, bespoke tailoring, and accessories for extraordinary women.",
+    "Browse all REGAL collections — six seasons of statement dressing from Port Harcourt. Ready-to-wear, bespoke tailoring, and accessories for extraordinary women.",
   alternates: { canonical: "/collections" },
   openGraph: {
     title: "Collections | REGAL",

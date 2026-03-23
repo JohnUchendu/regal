@@ -2,7 +2,7 @@ const items = [
   "Ready-to-Wear",
   "Bespoke Tailoring",
   "Accessories",
-  "Lagos · New York · London",
+  "Lagos · Port Harcourt · London",
   "New Season Now",
   "REGAL SS 2025",
 ];

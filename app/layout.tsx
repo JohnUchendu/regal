@@ -9,11 +9,11 @@ const BASE_URL = "https://regalofficial.com"; // ← update to your domain
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "REGAL — House of Fashion | Lagos",
+    default: "REGAL — House of Fashion | ",
     template: "%s | REGAL",
   },
   description:
-    "REGAL is a Lagos-born contemporary fashion house crafting ready-to-wear, bespoke tailoring, and accessories for extraordinary women. Dressing power, globally.",
+    "REGAL is a London-born contemporary fashion house crafting ready-to-wear, bespoke tailoring, and accessories for extraordinary women. Dressing power, globally.",
   keywords: [
     "Regal fashion",
     "Nigerian fashion brand",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     siteName: "REGAL",
     title: "REGAL — House of Fashion | Lagos",
     description:
-      "A Lagos-born contemporary fashion house dressing extraordinary women for the world. Ready-to-wear, bespoke tailoring, and accessories.",
+      "A London-born contemporary fashion house dressing extraordinary women for the world. Ready-to-wear, bespoke tailoring, and accessories.",
     images: [
       {
         url: "/og-image.jpg", // add a 1200×630 brand image to /public
