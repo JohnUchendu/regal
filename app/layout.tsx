@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     locale: "en_NG",
     url: BASE_URL,
     siteName: "REGAL",
-    title: "REGAL — House of Fashion | Lagos",
+    title: "REGAL — House of Fashion |",
     description:
       "A London-born contemporary fashion house dressing extraordinary women for the world. Ready-to-wear, bespoke tailoring, and accessories.",
     images: [
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "REGAL — House of Fashion | Lagos",
     description:
-      "A Lagos-born contemporary fashion house. Ready-to-wear, bespoke tailoring, and accessories for extraordinary women.",
+      "A London-born contemporary fashion house. Ready-to-wear, bespoke tailoring, and accessories for extraordinary women.",
     images: ["/og-image.jpg"],
     creator: "@regalofficial_",
   },
